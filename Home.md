@@ -1,6 +1,13 @@
 ## What Can the API Do?
 
-The Marksman RSC API can be used to integrate your existing inventory management, web store, or retail operations with Marksman RSC. Using our API you can:
+### Heads up
+The docs for this are outdated. They have not really been updated since 2017. If you require assistance please contact briceg@marksmanrsc.com.
+
+
+
+The Marksman RSC API can be used to integrate your existing inventory management, web store, or retail operations with Marksman RSC. There is also support for using it as a point-of-sale and store floor plan management system (for details and pricing, please contact briceg@marksmanrsc.com)
+
+Using our API you can:
 
 1. Place return handling requests in our system, and have your returns sent directly to us
    1. Outsource your return handling department directly to us.
